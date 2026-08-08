@@ -1,0 +1,365 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|c:\\users\\neste\\documents\\github\\it_elective_2_midterm_h1_h2_h3_canua\\consoleapp1\\carl\\views\\checkout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|solutionrelative:carl\\views\\checkout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|c:\\users\\neste\\documents\\github\\it_elective_2_midterm_h1_h2_h3_canua\\consoleapp1\\carl\\views\\shop\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|solutionrelative:carl\\views\\shop\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|c:\\users\\neste\\documents\\github\\it_elective_2_midterm_h1_h2_h3_canua\\consoleapp1\\carl\\views\\shop\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|solutionrelative:carl\\views\\shop\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|c:\\users\\neste\\documents\\github\\it_elective_2_midterm_h1_h2_h3_canua\\consoleapp1\\carl\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|solutionrelative:carl\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|c:\\users\\neste\\documents\\github\\it_elective_2_midterm_h1_h2_h3_canua\\consoleapp1\\carl\\views\\checkout\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|solutionrelative:carl\\views\\checkout\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|c:\\users\\neste\\documents\\github\\it_elective_2_midterm_h1_h2_h3_canua\\consoleapp1\\carl\\views\\checkout\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|solutionrelative:carl\\views\\checkout\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|c:\\users\\neste\\documents\\github\\it_elective_2_midterm_h1_h2_h3_canua\\consoleapp1\\carl\\views\\checkout\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|solutionrelative:carl\\views\\checkout\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|c:\\users\\neste\\documents\\github\\it_elective_2_midterm_h1_h2_h3_canua\\consoleapp1\\carl\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|solutionrelative:carl\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|c:\\users\\neste\\documents\\github\\it_elective_2_midterm_h1_h2_h3_canua\\consoleapp1\\carl\\models\\shoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|solutionrelative:carl\\models\\shoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|c:\\users\\neste\\documents\\github\\it_elective_2_midterm_h1_h2_h3_canua\\consoleapp1\\carl\\repositories\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|solutionrelative:carl\\repositories\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|c:\\users\\neste\\documents\\github\\it_elective_2_midterm_h1_h2_h3_canua\\consoleapp1\\carl\\repositories\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|solutionrelative:carl\\repositories\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|c:\\users\\neste\\documents\\github\\it_elective_2_midterm_h1_h2_h3_canua\\consoleapp1\\carl\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|solutionrelative:carl\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|c:\\users\\neste\\documents\\github\\it_elective_2_midterm_h1_h2_h3_canua\\consoleapp1\\carl\\controllers\\shopcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|solutionrelative:carl\\controllers\\shopcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|c:\\users\\neste\\documents\\github\\it_elective_2_midterm_h1_h2_h3_canua\\consoleapp1\\carl\\dtos\\checkoutformdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|solutionrelative:carl\\dtos\\checkoutformdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|c:\\users\\neste\\documents\\github\\it_elective_2_midterm_h1_h2_h3_canua\\consoleapp1\\carl\\dtos\\updatecartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|solutionrelative:carl\\dtos\\updatecartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|c:\\users\\neste\\documents\\github\\it_elective_2_midterm_h1_h2_h3_canua\\consoleapp1\\carl\\dtos\\addtocartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|solutionrelative:carl\\dtos\\addtocartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|c:\\users\\neste\\documents\\github\\it_elective_2_midterm_h1_h2_h3_canua\\consoleapp1\\carl\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|solutionrelative:carl\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|c:\\users\\neste\\documents\\github\\it_elective_2_midterm_h1_h2_h3_canua\\consoleapp1\\carl\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|solutionrelative:carl\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|c:\\users\\neste\\documents\\github\\it_elective_2_midterm_h1_h2_h3_canua\\consoleapp1\\carl\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A5DB6929-1F8A-4929-B7B9-FF37D33A257C}|Carl\\Carl.csproj|solutionrelative:carl\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 279,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Views\\Checkout\\Details.cshtml",
+              "RelativeDocumentMoniker": "Carl\\Views\\Checkout\\Details.cshtml",
+              "ToolTip": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Views\\Checkout\\Details.cshtml",
+              "RelativeToolTip": "Carl\\Views\\Checkout\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-08T03:38:02.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "History.cshtml",
+              "DocumentMoniker": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Views\\Checkout\\History.cshtml",
+              "RelativeDocumentMoniker": "Carl\\Views\\Checkout\\History.cshtml",
+              "ToolTip": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Views\\Checkout\\History.cshtml",
+              "RelativeToolTip": "Carl\\Views\\Checkout\\History.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-08T03:37:46.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Confirmation.cshtml",
+              "DocumentMoniker": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Views\\Checkout\\Confirmation.cshtml",
+              "RelativeDocumentMoniker": "Carl\\Views\\Checkout\\Confirmation.cshtml",
+              "ToolTip": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Views\\Checkout\\Confirmation.cshtml",
+              "RelativeToolTip": "Carl\\Views\\Checkout\\Confirmation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-08T03:37:29.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Views\\Checkout\\Index.cshtml",
+              "RelativeDocumentMoniker": "Carl\\Views\\Checkout\\Index.cshtml",
+              "ToolTip": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Views\\Checkout\\Index.cshtml*",
+              "RelativeToolTip": "Carl\\Views\\Checkout\\Index.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-08T03:37:11.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CheckoutController.cs",
+              "DocumentMoniker": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Controllers\\CheckoutController.cs",
+              "RelativeDocumentMoniker": "Carl\\Controllers\\CheckoutController.cs",
+              "ToolTip": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Controllers\\CheckoutController.cs",
+              "RelativeToolTip": "Carl\\Controllers\\CheckoutController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwF0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T03:36:03.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TransactionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Repositories\\TransactionRepository.cs",
+              "RelativeDocumentMoniker": "Carl\\Repositories\\TransactionRepository.cs",
+              "ToolTip": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Repositories\\TransactionRepository.cs",
+              "RelativeToolTip": "Carl\\Repositories\\TransactionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T03:28:36.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CartRepository.cs",
+              "DocumentMoniker": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Repositories\\CartRepository.cs",
+              "RelativeDocumentMoniker": "Carl\\Repositories\\CartRepository.cs",
+              "ToolTip": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Repositories\\CartRepository.cs",
+              "RelativeToolTip": "Carl\\Repositories\\CartRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T03:28:27.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Carl\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "Carl\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T03:28:09.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Carl\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Views\\Shared\\_Layout.cshtml*",
+              "RelativeToolTip": "Carl\\Views\\Shared\\_Layout.cshtml*",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAuwGIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-08T03:26:38.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cart.cshtml",
+              "DocumentMoniker": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Views\\Shop\\Cart.cshtml",
+              "RelativeDocumentMoniker": "Carl\\Views\\Shop\\Cart.cshtml",
+              "ToolTip": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Views\\Shop\\Cart.cshtml*",
+              "RelativeToolTip": "Carl\\Views\\Shop\\Cart.cshtml*",
+              "ViewState": "AgIAADEAAAAAAAAAAAAuwGQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-08T03:26:01.726Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Views\\Shop\\Index.cshtml",
+              "RelativeDocumentMoniker": "Carl\\Views\\Shop\\Index.cshtml",
+              "ToolTip": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Views\\Shop\\Index.cshtml*",
+              "RelativeToolTip": "Carl\\Views\\Shop\\Index.cshtml*",
+              "ViewState": "AgIAABYAAAAAAAAAAAAcwEoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-08T03:25:43.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ShopController.cs",
+              "DocumentMoniker": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Controllers\\ShopController.cs",
+              "RelativeDocumentMoniker": "Carl\\Controllers\\ShopController.cs",
+              "ToolTip": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Controllers\\ShopController.cs",
+              "RelativeToolTip": "Carl\\Controllers\\ShopController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAswFcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T03:22:40.616Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CheckoutFormDTO.cs",
+              "DocumentMoniker": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\DTOs\\CheckoutFormDTO.cs",
+              "RelativeDocumentMoniker": "Carl\\DTOs\\CheckoutFormDTO.cs",
+              "ToolTip": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\DTOs\\CheckoutFormDTO.cs",
+              "RelativeToolTip": "Carl\\DTOs\\CheckoutFormDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T03:20:04.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UpdateCartDTO.cs",
+              "DocumentMoniker": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\DTOs\\UpdateCartDTO.cs",
+              "RelativeDocumentMoniker": "Carl\\DTOs\\UpdateCartDTO.cs",
+              "ToolTip": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\DTOs\\UpdateCartDTO.cs",
+              "RelativeToolTip": "Carl\\DTOs\\UpdateCartDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T03:19:50.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AddToCartDTO.cs",
+              "DocumentMoniker": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\DTOs\\AddToCartDTO.cs",
+              "RelativeDocumentMoniker": "Carl\\DTOs\\AddToCartDTO.cs",
+              "ToolTip": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\DTOs\\AddToCartDTO.cs",
+              "RelativeToolTip": "Carl\\DTOs\\AddToCartDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T03:19:35.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "Carl\\Models\\Transaction.cs",
+              "ToolTip": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Models\\Transaction.cs",
+              "RelativeToolTip": "Carl\\Models\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T03:13:57.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ShoppingCart.cs",
+              "DocumentMoniker": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Models\\ShoppingCart.cs",
+              "RelativeDocumentMoniker": "Carl\\Models\\ShoppingCart.cs",
+              "ToolTip": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Models\\ShoppingCart.cs",
+              "RelativeToolTip": "Carl\\Models\\ShoppingCart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T03:13:33.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "Carl\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Models\\CartItem.cs",
+              "RelativeToolTip": "Carl\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T03:13:19.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Carl\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\neste\\Documents\\GitHub\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_CANUA\\ConsoleApp1\\Carl\\Models\\Product.cs",
+              "RelativeToolTip": "Carl\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-08T03:13:01.836Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 55,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

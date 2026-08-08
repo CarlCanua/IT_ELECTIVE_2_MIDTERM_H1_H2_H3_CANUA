@@ -1,0 +1,45 @@
+﻿@model Carl.Models.Transaction
+@{
+    ViewData["Title"] = "Order Confirmation";
+}
+
+<div class="alert alert-success mt-4">
+    <h2>Thank You for Your Order!</h2>
+    <p>Your transaction has been processed successfully.</p>
+</div>
+<div class="card mb-4">
+    <div class="card-header fw-bold">Transaction Summary</div>
+    <div class="card-body">
+        <p><strong>Transaction ID:</strong> @Model.TransactionId</p>
+        <p><strong>Date:</strong> @Model.Date.ToString("f")</p>
+        <p><strong>Customer:</strong> @Model.CustomerName</p>
+        @if (!string.IsNullOrEmpty(Model.CustomerEmail))
+        {
+            <p><strong>Email:</strong> @Model.CustomerEmail</p>
+        }
+    </div>
+</div>
+<h4>Items Purchased</h4>
+<table class="table table-bordered">
+    <thead class="table-dark">
+        <tr><th>Product</th><th>Unit Price</th><th>Quantity</th><th>Line Total</th></tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.PurchasedItems)
+        {
+            <tr>
+                <td>@item.ProductName</td>
+                <td>$@item.UnitPrice.ToString("F2")</td>
+                <td>@item.Quantity</td>
+                <td>$@item.LineTotal.ToString("F2")</td>
+            </tr>
+        }
+    </tbody>
+    <tfoot>
+        <tr>
+            <td colspan="3" class="text-end fw-bold">Total Paid:</td>
+            <td class="fw-bold text-success fs-5">$@Model.TotalAmount.ToString("F2")</td>
+        </tr>
+    </tfoot>
+</table>
+<a asp-controller="Shop" asp-action="Index" class="btn btn-primary mt-3">Return to Shop</a>
